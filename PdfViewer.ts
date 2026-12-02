@@ -1,4 +1,4 @@
-// PdfViewer@1: the shim behind `control PdfViewer` (pdf.osy).
+// PdfViewer@1: the shim behind `control PdfViewer` (PdfViewer.osy).
 //
 // It owns four things and no more: getting the bytes, getting pdf.js, painting a page, and knowing which page is
 // showing. Everything a reader presses (page numbers, zoom controls, a download link) is the app's, rendered into the
@@ -8,7 +8,7 @@
 // but the platform's file endpoint does not serve byte ranges, so a range request would receive the entire body
 // anyway. Fetching once and handing pdf.js a buffer is the same number of bytes in one request, and it takes the
 // signed URL out of the picture as soon as the document is open, so nothing can expire underneath a reader.
-import type { PdfViewerProps, PdfViewerHost, PdfViewerHandle } from './pdf.control';
+import type { PdfViewerProps, PdfViewerHost, PdfViewerHandle } from './PdfViewer.control';
 import { loadPdfJs, openDocument, type PdfJs, type PdfDoc } from './pdf-open';
 
 const ZOOM_STEPS = [50, 75, 100, 125, 150, 200, 300, 400];

@@ -7,9 +7,9 @@
     {
       "name": "PdfThumbnail",
       "hash": "e2bec081c987a18f283de530b9316f4d0b1ea1e8f14bc65afe6d74d059a4edf9",
-      "file": "pdf-thumbnail.js",
+      "file": "PdfThumbnail.js",
       "contentType": "text/javascript",
-      "source": "pdf-thumbnail.ts",
+      "source": "PdfThumbnail.ts",
       "chunks": [
         {
           "name": "Core",
@@ -44,9 +44,9 @@
     {
       "name": "PdfViewer",
       "hash": "f3a6bb03d236cd736cc492b35d2c57a41771427aec5c4b13a2bf51b352faac1c",
-      "file": "pdf.js",
+      "file": "PdfViewer.js",
       "contentType": "text/javascript",
-      "source": "pdf.ts",
+      "source": "PdfViewer.ts",
       "chunks": [
         {
           "name": "Core",

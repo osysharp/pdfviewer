@@ -1,4 +1,4 @@
-// PdfThumbnail@1 — the shim behind `control PdfThumbnail` (pdf-thumbnail.osy).
+// PdfThumbnail@1 — the shim behind `control PdfThumbnail` (PdfThumbnail.osy).
 //
 // It draws one page and stops. No scroller, no observers, no text layer, no commands: everything the viewer needs
 // in order to be READ is exactly what a picture does not need, which is why this is its own control rather than a
@@ -7,7 +7,7 @@
 // The text layer's absence is deliberate and worth stating. A thumbnail is decorative — it is 128 pixels wide and
 // nobody selects text in it — so the element is given an accessible NAME instead, and the document's words stay
 // where they can be read: in the viewer.
-import type { PdfThumbnailProps, PdfThumbnailHost, PdfThumbnailHandle } from './pdf-thumbnail.control';
+import type { PdfThumbnailProps, PdfThumbnailHost, PdfThumbnailHandle } from './PdfThumbnail.control';
 import { loadPdfJs, openDocument, type PdfJs, type PdfDoc } from './pdf-open';
 
 export function mount(el: HTMLElement, props: PdfThumbnailProps, host: PdfThumbnailHost): PdfThumbnailHandle {

@@ -6,19 +6,20 @@
 // `node_modules/` is not shipped either. Nothing is excluded implicitly: the globs below are the complete list of
 // what the package contains.
 package Osysharp.PdfViewer {
-  version     "1.1.0";
-  minPlatform "0.14.0";
+  version     "1.2.0";
+  minPlatform "0.27.0";
   contract    "1.1";
   summary     "a paged PDF reader over a `FileAsset`, canvas-rendered, with a real text layer.";
 
   model    "*.osy";
   controls "osyrin.lock";
-  controls "pdf.js";
-  controls "pdf-thumbnail.js";
+  controls "PdfViewer.js";
+  controls "PdfThumbnail.js";
   controls "pdfjs-core.js";
   controls "pdfjs-worker.js";
   controls "wasm/**";
   // Listed under `controls`, not `fonts`. The `fonts` role is for an app's own webfonts; these are pdf.js's internal
   // standard fonts (`.pfb`, plus Liberation `.ttf`), fetched by the control at runtime, so they are control assets.
   controls "fonts/**";
+  layout "Osysharp.PdfViewer" members;
 }

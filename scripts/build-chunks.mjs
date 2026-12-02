@@ -34,9 +34,9 @@ const out = app;
 // ── Core and Worker: shipped pre-minified, so this is a copy, not a build ─────────────────────────────────────
 // Deliberately not re-bundled: esbuild over an already-minified ESM bundle would add nothing, and would become one
 // more thing to re-verify against every pdf.js release.
-// Named `pdfjs-*`, not `pdf.js`. The kit's own bundled shim is `pdf.js` (the sibling of `pdf.osy`, which is what
-// `osy control add` reads), so copying pdf.js's core here under its upstream name would overwrite the shim with the
-// library: a kit that still builds and pins, but mounts the wrong thing.
+// Named `pdfjs-*`, so a chunk never takes the name of a shim: the shims are `PdfViewer.js` and `PdfThumbnail.js`, each
+// the sibling of its control's `.osy` (what `osy control add` reads), and a chunk copied over one would leave a kit that
+// still builds and pins, but mounts the library instead of the shim.
 copyFileSync(join(dist, 'build', 'pdf.min.mjs'), join(out, 'pdfjs-core.js'));
 copyFileSync(join(dist, 'build', 'pdf.worker.min.mjs'), join(out, 'pdfjs-worker.js'));
 
